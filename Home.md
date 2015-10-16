@@ -1,3 +1,4 @@
+# Documentation
 This wiki describes what the Fleximport plugin does and how to use it.
 
 ## What does it do?
