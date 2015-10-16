@@ -12,3 +12,4 @@ All you need is a datasource like a csv-file (comma-separated-values) like you c
 1. Installation
 2. [Preparing Fleximport for first usage](https://github.com/Krassmus/Fleximport/wiki/Preparing-Fleximport-for-first-usage)
 3. Datamapping
+4. Advanced datamapping with plugins
