@@ -14,6 +14,8 @@ You can also select a *fixed value* to match to a table-field. For example in th
 
 In a few tables and a few fields you have the ability to set a special matching to get a very special import-result. For example in the courseimport you can try to match the primary key `seminar_id` to the course-number of the imported table. This means that Fleximport searches the courses in Stud.IP for the coursenumber. And when it finds one it matches its `seminar_id` to the `seminar_id` to the imported course. And yes that means that the imported data will not create a new course but rather update the existing course that was identified by the course-number.
 
+### Dynamic fields
+
 Okay, that was really a special matching. Another special matching is the custom field `fleximport_dozenten` in the courseimport that appears at the end of the field-list. This *field* is not a real field in the database but a dynamic field. You can set user_ids or usernames or emails of teachers here to define whose course this is. You can define which data-table field is responsible and which format will be expected for the values of this field.
 
 ### Plugin matchings
