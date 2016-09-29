@@ -13,3 +13,4 @@ All you need is a datasource like a csv-file (comma-separated-values) like you c
 2. [Preparing Fleximport for first usage](https://github.com/Krassmus/Fleximport/wiki/Preparing-Fleximport-for-first-usage)
 3. [Datamapping](https://github.com/Krassmus/Fleximport/wiki/Datamapping)
 4. Advanced datamapping with plugins
+5. [Cronjobs](https://github.com/Krassmus/Fleximport/wiki/Cronjobs)
